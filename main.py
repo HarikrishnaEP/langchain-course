@@ -43,8 +43,7 @@ def main():
     response = chain.invoke({"information": information})
     print(response.content)
 
-    # response = llm.invoke("Say hello in one sentence")
-    # print(response.content)   # ✅ THIS IS REQUIRED
+    print("Testing complete. Goodbye!")
 
 if __name__ == "__main__":
     main()
