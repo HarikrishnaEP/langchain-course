@@ -36,14 +36,14 @@ def main():
         template=summary_template
     )
 
-    # llm = ChatGroq(temperature=0,model="llama-3.1-8b-instant")
-    llm = ChatOllama(temperature=0,model="gemma3:270m")
+    llm = ChatGroq(temperature=0,model="llama-3.1-8b-instant")
+    #llm = ChatOllama(temperature=0,model="gemma2:9b")
     chain = summary_prompt_template | llm
 
     response = chain.invoke({"information": information})
     print(response.content)
 
-    print("Testing complete. Goodbye!")
+    print("Testing complete. ")
 
 if __name__ == "__main__":
     main()
